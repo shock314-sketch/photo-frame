@@ -1,6 +1,6 @@
 {
-    "code":  17,
-    "name":  "2.5",
-    "sha256":  "319c9ba5ddb547e2fb2c796bbdc7e92dfe620560f2c63edc85107cef492c3b92",
-    "notes":  "More dependable: encrypted photos keep their full quality, interrupted downloads no longer lose photos, and Settings has a new Status \u0026 problems page."
+    "code":  18,
+    "name":  "2.6",
+    "sha256":  "1321e2a697c42250d365dcadd93e9b22b523b15361c13af4f312617bff5888a0",
+    "notes":  "The web page and messages keep working while the screen is off. The frame asks Android for this once; you can also find it under Send from a phone or computer."
 }
